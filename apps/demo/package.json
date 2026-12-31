@@ -1,0 +1,13 @@
+{
+  "name": "@durable-agui/demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Placeholder for the upcoming zero-API-key interactive demo",
+  "license": "MIT",
+  "scripts": {
+    "build": "node -e \"console.log('@durable-agui/demo: placeholder — no build yet')\"",
+    "typecheck": "node -e \"console.log('@durable-agui/demo: placeholder — no typecheck yet')\"",
+    "test": "node -e \"console.log('@durable-agui/demo: placeholder — no tests yet')\"",
+    "clean": "node -e \"process.exit(0)\""
+  }
+}
